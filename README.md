@@ -85,5 +85,3 @@ Goodbye
 This project is available under the MIT License.
 
 ⸻
-
-If you’d like, I can also create a badges section, screenshots, or format it in a more aesthetic GitHub-style layout. 😊
